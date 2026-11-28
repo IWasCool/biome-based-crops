@@ -12,6 +12,8 @@ Biome Based Crops makes crops, saplings, and other plants grow only in suitable 
 
 ## Compatibility
 
+For Minecraft 1.21.1 on NeoForge.
+
 - **Plants:** Supports vanilla plants, Farmer’s Delight, and compatible add-ons.
 - **Recipe viewers:** Integrates with JEI, EMI, and REI.
 - **Climate systems:** Offers optional integrations with Tough As Nails and Northstar.
@@ -28,6 +30,10 @@ Biome Based Crops makes crops, saplings, and other plants grow only in suitable 
 `de_de`, `en_us`, `es_es`, `es_mx`, `fr_fr`, `id_id`, `it_it`, `ja_jp`, `ko_kr`, `pl_pl`, `pt_br`, `pt_pt`, `ru_ru`, `tr_tr`, `vi_vn`, `zh_cn`, `zh_tw`
 
 Other locales fall back to English.
+
+## Downloads
+
+[Modrinth](https://modrinth.com/mod/biome-based-crops) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/biome-based-crops) · [GitHub Releases](https://github.com/IWasCool/biome-based-crops/releases)
 
 ## License
 
