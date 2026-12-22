@@ -1,41 +1,34 @@
-# Biome Based Crops
+<p align="center">
+  <img src="https://media.forgecdn.net/attachments/description/1706291/description_a5dfd386-b64c-4a4c-9017-ddfc2f00f6fc.png" alt="Biome Based Crops" width="560">
+</p>
 
-Biome Based Crops makes crops, saplings, and other plants grow only in suitable climates. Find a climate that supports what you want to grow, or build a greenhouse and create the right conditions yourself. Greenhouses can also recreate biomes for biome-specific mob spawning, making them useful for skyblock worlds and farms built outside their native biomes.
+### Description
 
-## Features
+Crops, saplings and other plants need the right climate to grow. Find a suitable biome or build a **greenhouse** to grow them at home. Greenhouses can also recreate the conditions for biome-specific mob spawns, even in a skyblock world.
 
-- **Climate-based growth:** Plants have climate requirements ranging from Icy to Hot. Bone meal follows the same rules as natural growth.
-- **Biome greenhouses:** Recreate a biome by matching its climate, floor blocks, and interior materials.
-- **Electrical Thermoregulator:** Heat or cool an area or greenhouse using Forge Energy (FE).
-- **Biomes Notebook:** Browse biomes and look up their climate, floor, and interior requirements.
-- **Thermometer:** Check the local climate and biome.
+### Features
 
-## Compatibility
+- **Plant climates** range from Icy to Hot. Bone meal follows the same rules as natural growth.
+- **Greenhouses** recreate a biome when the climate, floor and interior match its requirements.
+- The **Electrical Thermoregulator** uses Forge Energy to heat or cool an area.
+- The **Biomes Notebook** lists the climate and building materials each biome needs.
+- The **Thermometer** shows your current biome and climate.
 
-For Minecraft 1.21.1 on NeoForge.
+### Compatibility
 
-- **Plants:** Supports vanilla plants, Farmer’s Delight, and compatible add-ons.
-- **Recipe viewers:** Integrates with JEI, EMI, and REI.
-- **Climate systems:** Offers optional integrations with Tough As Nails and Northstar.
-- **Fertilizers:** Applies environmental checks to Create’s Tree Fertilizer and Slice & Dice’s fertilizer sprinklers.
+For Minecraft 1.21.1 with NeoForge.
 
-## Configuration
+- Grow vanilla plants and crops from **Farmer’s Delight** and compatible add-ons.
+- Open item recipes and uses from the notebook with **JEI, EMI or REI**.
+- Climate checks work with **Tough As Nails** and **Northstar**.
+- **Create’s Tree Fertilizer** and **Slice & Dice’s fertilizer sprinklers** respect growing conditions.
 
-- Set the climates required for each plant to grow.
+### Configuration
+
+- Set each plant’s preferred climates.
 - Restrict plants to specific biomes or biome tags.
-- Adjust greenhouse floor and interior requirements.
+- Choose which floor and interior blocks a greenhouse needs.
 
-## Language Support
+---
 
-`de_de`, `en_us`, `es_es`, `es_mx`, `fr_fr`, `id_id`, `it_it`, `ja_jp`, `ko_kr`, `pl_pl`, `pt_br`, `pt_pt`, `ru_ru`, `tr_tr`, `uk_ua`, `vi_vn`, `zh_cn`, `zh_tw`
-
-Other locales fall back to English.
-
-## Downloads
-
-[Modrinth](https://modrinth.com/mod/biome-based-crops) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/biome-based-crops) · [GitHub Releases](https://github.com/IWasCool/biome-based-crops/releases)
-
-## License
-
-- [MIT License](LICENSE)
-- [NeoForge template notice](TEMPLATE_LICENSE.txt)
+[Modrinth](https://modrinth.com/mod/biome-based-crops) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/biome-based-crops) · [MIT License](LICENSE) · [NeoForge template notice](TEMPLATE_LICENSE.txt)
